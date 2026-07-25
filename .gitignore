@@ -1,0 +1,95 @@
+# Codex/本地工具记录
+/.waylog/
+
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# 私密配置与环境变量
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python 缓存、虚拟环境与测试产物
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Node.js 依赖（预防后续工具引入）
+node_modules/
+
+# Visual Studio / C++ 编译产物
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+
+# 数据集、本机数据清单与训练产物
+data/
+dataset/
+datasets/
+*.pgm
+/T2/faces.csv
+checkpoints/
+models/
+runs/
+outputs/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# LaTeX 中间文件与构建目录（保留 .tex 源文件）
+**/out/
+/大作业/IEEE-conference-template-062824/*.pdf
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+
+# 课程原始要求、参考资料与重复文档，不属于核心实现
+/T2/doc/
+/大作业/素材/
+/大作业/要求/
